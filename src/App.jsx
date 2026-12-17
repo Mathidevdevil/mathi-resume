@@ -43,14 +43,14 @@ function App() {
 
   return (
     <div className="bg-gray-100 min-h-screen py-10 print:bg-white print:py-0">
-      <div ref={resumeRef} className="max-w-[210mm] mx-auto bg-white shadow-xl print:shadow-none p-4 md:p-10 print:p-0">
+      <div ref={resumeRef} className="max-w-[210mm] mx-auto bg-white shadow-xl print:shadow-none p-4 md:p-8 print:p-0">
         <ResumeHeader />
         <div className="space-y-3">
           <Profile />
-          <Education />
-          <Experience />
-          <Projects />
           <Skills />
+          <Projects />
+          <Experience />
+          <Education />
         </div>
       </div>
 
